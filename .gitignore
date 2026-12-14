@@ -14,3 +14,7 @@ application-local.properties
 Thumbs.db
 # Generated reports
 output/
+
+# Personal study notes (stay local, not in the repo)
+docs/TECH-NOTES.md
+docs/INTERVIEW-QUESTIONS.md
