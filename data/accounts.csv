@@ -1,0 +1,6 @@
+accountId,owner,currency,openingBalance,status
+ACC-1001,Alex Lee,USD,1000.00,ACTIVE
+ACC-1002,Sam Chen,USD,250.00,ACTIVE
+ACC-1003,Jordan Smith,USD,0.00,ACTIVE
+ACC-1004,Morgan Lane,EUR,500.00,ACTIVE
+ACC-1005,Taylor Brooks,USD,75.00,FROZEN

@@ -1,0 +1,16 @@
+# Build output
+target/
+out/
+# IDE
+.idea/
+*.iml
+# Secrets: never commit these
+.env
+*.env
+application-local.yml
+application-local.properties
+# OS
+.DS_Store
+Thumbs.db
+# Generated reports
+output/
