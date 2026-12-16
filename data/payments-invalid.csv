@@ -1,6 +1,0 @@
-requestId,fromAccount,toAccount,amount,currency
-P-10,ACC-1001,ACC-1002,abc,USD
-P-11,ACC-1001,ACC-1002,10.00
-P-12,ACC-1001,,10.00,USD
-P-13,ACC-1001,ACC-1002,10.005,USD
-P-14,ACC-1001,ACC-1002,10.00,usd
